@@ -1,4 +1,4 @@
-﻿# DisplayDeck weather module: Open-Meteo (https://open-meteo.com/). MIT License (code). Data: CC BY 4.0.
+﻿# DisplayDeck weather MOD (sample): Open-Meteo (https://open-meteo.com/). Unofficial. MIT License (code). Data: CC BY 4.0.
 $ProgressPreference = 'SilentlyContinue'
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding($false)
@@ -8,7 +8,7 @@ if ([string]::IsNullOrEmpty($lang)) { $lang = 'en' }
 $primary = $lang.Split('-')[0].ToLowerInvariant()
 $ja = ($primary -eq 'ja')
 $ua = $env:DISPLAYDECK_USER_AGENT
-if ([string]::IsNullOrEmpty($ua)) { $ua = 'DisplayDeck-openmeteo-module' }
+if ([string]::IsNullOrEmpty($ua)) { $ua = 'DisplayDeck-openmeteo-mod' }
 
 function Out-Json($obj) {
     $json = ConvertTo-Json -InputObject $obj -Compress -Depth 4
@@ -42,7 +42,7 @@ function Get-Weather($code) {
     switch ($code) {
         0  { $icon = 'sun'; $t.ja = '晴れ'; $t.en = 'Clear' }
         1  { $icon = 'sun'; $t.ja = '晴れ'; $t.en = 'Mostly clear' }
-        2  { $icon = 'cloud'; $t.ja = '晴れ時々くもり'; $t.en = 'Partly cloudy' }
+        2  { $icon = 'partly'; $t.ja = '晴れ時々くもり'; $t.en = 'Partly cloudy' }
         3  { $icon = 'cloud'; $t.ja = 'くもり'; $t.en = 'Overcast' }
         45 { $icon = 'fog'; $t.ja = '霧'; $t.en = 'Fog' }
         48 { $icon = 'fog'; $t.ja = '霧'; $t.en = 'Rime fog' }
@@ -65,7 +65,7 @@ try {
     if ($null -ne $place) { $place = $place.Trim() }
     if ([string]::IsNullOrEmpty($place)) { Fail '場所が設定されていません' 'No place is set' }
 
-    $dataDir = $env:DISPLAYDECK_MODULE_DATA
+    $dataDir = $env:DISPLAYDECK_MOD_DATA
     $cacheFile = $null
     if (-not [string]::IsNullOrEmpty($dataDir)) {
         try {
