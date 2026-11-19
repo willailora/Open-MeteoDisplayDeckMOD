@@ -1,0 +1,17 @@
+{
+  "id": "openmeteo",
+  "kind": "weather",
+  "name": "Open-Meteo (world weather)",
+  "name_ja": "Open-Meteo（世界の天気）",
+  "version": "1.0.1",
+  "command": "weather.ps1",
+  "intervalMinutes": 30,
+  "credit": "Weather data by Open-Meteo.com (CC BY 4.0)",
+  "credit_ja": "天気: Open-Meteo.com（CC BY 4.0）",
+  "creditShort": "Open-Meteo.com",
+  "creditUrl": "https://open-meteo.com/",
+  "hosts": ["api.open-meteo.com", "geocoding-api.open-meteo.com"],
+  "settings": [
+    { "key": "place", "label": "Place (city name)", "label_ja": "場所（都市名）" }
+  ]
+}
