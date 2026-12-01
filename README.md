@@ -12,7 +12,7 @@ Repository: https://github.com/willailora/Open-MeteoDisplayDeckMOD
   - DisplayDeck の機能として提供・サポートするものではありません。
 - 時計のカードに、世界の都市の天気（天気・最高/最低気温・降水確率）を出します。データは [Open-Meteo](https://open-meteo.com/) から取ります。
 - Open-Meteo の公式のものではなく、Open-Meteo とは関係ありません。
-- MOD 1.2.0 で、DisplayDeck 1.7（公開時期は未定）から使える分類「実用」（`utility`）を追加しました。古い版の DisplayDeck はこの項目を読み飛ばします。
+- MOD 1.2.0 で、DisplayDeck 1.8（公開時期は未定）から使える分類「実用」（`utility`）を追加しました。古い版の DisplayDeck はこの項目を読み飛ばします。
 
 ### 注意（必ずお読みください）
 - この MOD は、**予告なく使えなくなることがあります**。
@@ -74,7 +74,7 @@ MOD の作り方（`mod.json` の項目、渡される環境変数、出力の�
   - It is not a DisplayDeck feature and is not supported as one.
 - It shows the weather for cities worldwide on the clock card (condition, high/low, chance of rain). Data comes from [Open-Meteo](https://open-meteo.com/).
 - It is unofficial and not affiliated with Open-Meteo.
-- MOD 1.2.0 adds the Utility category (`utility`) for DisplayDeck 1.7 (release date to be determined). Older versions of DisplayDeck skip this field.
+- MOD 1.2.0 adds the Utility category (`utility`) for DisplayDeck 1.8 (release date to be determined). Older versions of DisplayDeck skip this field.
 
 ### Important
 - This MOD **may stop working at any time without notice**.
