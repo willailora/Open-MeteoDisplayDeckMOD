@@ -126,7 +126,6 @@ try {
     $out = @{ area = $name; weather = ''; icon = ''; tomorrow = $tomorrow; error = $null }
     $v = @($d.weather_code)[$i]
     if ($null -ne $v) { $w = Get-Weather ([int]$v); $out.weather = $w.text; $out.icon = $w.icon }
-    $out.max = $null; $out.min = $null; $out.pop = $null
     $v = @($d.temperature_2m_max)[$i]; if ($null -ne $v) { $out.max = [int][Math]::Round([double]$v, 0, [MidpointRounding]::AwayFromZero) }
     $v = @($d.temperature_2m_min)[$i]; if ($null -ne $v) { $out.min = [int][Math]::Round([double]$v, 0, [MidpointRounding]::AwayFromZero) }
     $v = @($d.precipitation_probability_max)[$i]; if ($null -ne $v) { $out.pop = [int][Math]::Round([double]$v, 0) }
